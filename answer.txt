@@ -1,0 +1,7 @@
+Explanation for == vs .equals():
+
+The == operator compares memory addresses (reference equality) for objects. When we create a String using new String(...), a new object is created even if the content is identical. Therefore, comparing two such strings with == returns false because they point to different memory locations.
+
+The .equals() method compares the actual content of the strings (character by character). It returns true if the sequences of characters are the same.
+
+For ISBNs, we care about the value, not the object identity, so .equals() is the correct choice.

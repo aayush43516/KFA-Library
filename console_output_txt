@@ -1,0 +1,89 @@
+"C:\Program Files\Java\jdk-26.0.1\bin\java.exe" "-javaagent:C:\Program Files\JetBrains\IntelliJ IDEA 2026.2.0.1\lib\idea_rt.jar=60083" -Dfile.encoding=UTF-8 -Dsun.stdout.encoding=UTF-8 -Dsun.stderr.encoding=UTF-8 -classpath "C:\Users\Hp\IdeaProjects\KL Kfa library\out\production\KL Kfa library" KFALibrary
+=== A1: sanitizeTitle ===
+The Great Gutsby
+Hello World
+Java Programming
+
+=== A2: Receipt & == vs .equals ===
+Member: Alice
+Item: The Great Gatsby
+Due date: 2026-08-16 (placeholder)
+------------------------
+== : false
+.equals() : true
+Explanation: == compares references, .equals() compares content.
+
+=== B1: Shelf grid ===
+Placed at [0][0]
+Placed at [0][1]
+Shelf 0: ISBN001, ISBN002, [empty], [empty], [empty], [empty], [empty], [empty], [empty], [empty]
+Shelf 1: [empty], [empty], [empty], [empty], [empty], [empty], [empty], [empty], [empty], [empty]
+Shelf 2: [empty], [empty], [empty], [empty], [empty], [empty], [empty], [empty], [empty], [empty]
+Shelf 3: [empty], [empty], [empty], [empty], [empty], [empty], [empty], [empty], [empty], [empty]
+Shelf 4: [empty], [empty], [empty], [empty], [empty], [empty], [empty], [empty], [empty], [empty]
+
+=== B2: Book array operations ===
+Original:
+Book A (ISBN: b1, $20.0) by A1
+Book B (ISBN: b2, $30.0) by A2
+Book C (ISBN: b3, $25.0) by A3
+Book D (ISBN: b4, $10.0) by A4
+Book E (ISBN: b5, $40.0) by A5
+Most expensive: Book E (ISBN: b5, $40.0) by A5
+After reverse:
+Book E (ISBN: b5, $40.0) by A5
+Book D (ISBN: b4, $10.0) by A4
+Book C (ISBN: b3, $25.0) by A3
+Book B (ISBN: b2, $30.0) by A2
+Book A (ISBN: b1, $20.0) by A1
+
+=== C: Catalogue ArrayList ===
+Initial:
+Java Programming (ISBN: isbn1, $45.0) by X
+Data Structures (ISBN: isbn2, $35.0) by Y
+Algorithms (ISBN: isbn3, $50.0) by Z
+Design Patterns (ISBN: isbn4, $40.0) by W
+
+Sorted by price:
+Data Structures (ISBN: isbn2, $35.0) by Y
+Design Patterns (ISBN: isbn4, $40.0) by W
+Java Programming (ISBN: isbn1, $45.0) by X
+Algorithms (ISBN: isbn3, $50.0) by Z
+
+Sorted by title:
+Algorithms (ISBN: isbn3, $50.0) by Z
+Data Structures (ISBN: isbn2, $35.0) by Y
+Design Patterns (ISBN: isbn4, $40.0) by W
+Java Programming (ISBN: isbn1, $45.0) by X
+
+Search 'Java':
+Java Programming (ISBN: isbn1, $45.0) by X
+
+Remove isbn1: true
+After removal:
+Algorithms (ISBN: isbn3, $50.0) by Z
+Data Structures (ISBN: isbn2, $35.0) by Y
+Design Patterns (ISBN: isbn4, $40.0) by W
+
+Undo removal:
+Undo successful: Java Programming
+After undo:
+Algorithms (ISBN: isbn3, $50.0) by Z
+Data Structures (ISBN: isbn2, $35.0) by Y
+Design Patterns (ISBN: isbn4, $40.0) by W
+Java Programming (ISBN: isbn1, $45.0) by X
+
+=== D1: Double-borrow ===
+Borrow isbn1: true
+Borrow isbn1 again: false
+Borrow isbn2: true
+Return isbn1, borrow again: true
+
+=== D2: ISBN lookup ===
+Find isbn2: Data Structures (ISBN: isbn2, $35.0) by Y
+Find nonexistent: null
+
+=== D3: Most borrowed ===
+Most borrowed: Python (4 times)
+
+Process finished with exit code 0
